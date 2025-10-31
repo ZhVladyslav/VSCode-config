@@ -1,18 +1,25 @@
 {
   // size
   "debug.console.fontSize": 14,
-  "terminal.integrated.fontSize": 14,
   "scm.inputFontSize": 14,
   "notebook.markup.fontSize": 14,
   "editor.scrollbar.verticalScrollbarSize": 12,
   "window.zoomLevel": 0.5,
-
+  
   // VS code
   "files.autoSave": "onFocusChange",
   "editor.minimap.enabled": false,
-
-  // console
-  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  
+  // terminal
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.profiles.windows": {
+    "Git Bash": {
+      "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+      "icon": "terminal-bash"
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  // "terminal.integrated.defaultProfile.windows": "Command Prompt",
 
   // theme
   "workbench.colorTheme": "Webstorm New Dark",
@@ -87,5 +94,8 @@
       "generateMap": false
     }
   ],
-  "hediet.vscode-drawio.resizeImages": null
+  "hediet.vscode-drawio.resizeImages": null,
+  "emmet.includeLanguages": {
+    "typescript": "typescriptreact "
+  }
 }

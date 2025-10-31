@@ -11,6 +11,10 @@ const extensionPack = {
     "Simple React Snippets": "burkeholland.simple-react-snippets", // react сніпети
   },
 
+  git: {
+    "Git Graph": "mhutchie.git-graph",
+  },
+
   lang: {
     "Code Spell Checker": "streetsidesoftware.code-spell-checker", // перевірка граматики (English)
     "Code Spell Checker UA": "streetsidesoftware.code-spell-checker-ukrainian", // перевірка граматики (Ukrainian)
